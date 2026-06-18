@@ -26,7 +26,8 @@
         "coldbox":"^8.0.0",
         "cbsecurity":"^3.0.0",
         "mementifier":"^3.3.0",
-        "cbvalidation":"^4.1.0"
+        "cbvalidation":"^4.1.0",
+        "socketbox":"^2.0.12"
     },
     "installPaths":{
         "coldbox":"coldbox/",
@@ -35,7 +36,8 @@
         "cbsecurity":"modules/cbsecurity/",
         "route-visualizer":"modules/route-visualizer/",
         "mementifier":"modules/mementifier/",
-        "cbvalidation":"modules/cbvalidation/"
+        "cbvalidation":"modules/cbvalidation/",
+        "socketbox":"modules/socketbox/"
     },
     "scripts":{
         "postInstall":"pathExists .env || cp .env.example .env && package set ignore=[]",
