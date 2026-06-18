@@ -1,7 +1,7 @@
 {
     "name":"App",
     "app":{
-        "cfengine":"boxlang@1"
+        "cfengine":"lucee"
     },
     "jvm":{
         "heapSize":"512",
@@ -11,9 +11,10 @@
     "web":{
         "rewrites":{
             "enable":true
+        },
+        "websocket":{
+            "enable":true,
+            "listener":"handlers/WebSocket.cfc"
         }
-    },
-    "scripts":{
-        "onServerInitialInstall":"install bx-compat-cfml,bx-esapi"
     }
 }
